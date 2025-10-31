@@ -1,0 +1,66 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+env/
+ENV/
+venv/
+env.bak/
+
+# Environment variables
+*.env
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+
+# Node dependencies (if any)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Temporary / build files
+tmp/
+temp/
+*.bak
+*.swp
+*.tmp
+
+# Test and coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+.cache/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# macOS files
+*.DS_Store
+
+# Compiled output
+dist/
+build/
+
+# Python packaging
+*.egg-info/
+.eggs/
+
+# Misc
+.history/
